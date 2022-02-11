@@ -14,11 +14,11 @@ Ben Jenkins
    2. [Player's Role](#Player's-Role)  
 
 # 1: Game Overview  
-   # High Concept  
+   ### High Concept  
 # 2: Features  
-   # Unique Selling Point  
+   ### Unique Selling Point  
 # 3: Objectives  
-   # Sub Objectives  
+   ### Sub Objectives  
 # 4: Premise  
-   # Game's Setting
-   # Player's Role
+   ### Game's Setting
+   ### Player's Role
