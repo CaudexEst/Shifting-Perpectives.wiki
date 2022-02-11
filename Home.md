@@ -4,7 +4,7 @@ Ben Jenkins
 
 # Table of Contents
 1. [Game Overview](#1:-Game-Overview)  
-   1. [High Concept] (#High-Concept)  
+   1. [High Concept](#High-Concept)  
 2. [Features](#2:-Features)
    1. [Unique Selling Points](#Unique-Selling-Points)  
 3. [Objectives](#3:-Game=Objectives)
