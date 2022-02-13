@@ -23,8 +23,8 @@ Ben Jenkins
 Shifting Perspectives is a perspective-based puzzle game where players attempt to stack boxes to complete a shape from multiple perspectives. The challenge arises from only using a limited amount of boxes to complete shapes from multiple angles that may conflict with each other.  
 # 2: Features  
    ### Unique Selling Point  
-*Perspective-Oriented Challenge  
-*Resource-Limited Planning  
+* Perspective-Oriented Challenge  
+* Resource-Limited Planning  
 # 3: Objectives  
 The objective of the game is to play solid and translucent blocks in order to build shapes seen from different sides of a cube.  
    ### Sub Objectives  
